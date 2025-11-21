@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ZAIMIA Adam — Translator & Interpreter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header>
+    <div class="brand">
+      <img src="logo.png" alt="ZA logo" class="logo-img">
+
+      <div class="title">
+        <div class="name">ZAIMIA ADAM</div>
+        <div class="role">Translator | Interpreter — Arabic • French • English</div>
+      </div>
+    </div>
+
+    <div class="lang">
+      <button id="btn-en" class="lang-btn active">English</button>
+      <button id="btn-ar" class="lang-btn">العربية</button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ================= ENGLISH VERSION ================= -->
+    <section id="en" class="panel about-card fade-up">
+      <div class="about-content">
+        <img src="profile.jpg" alt="Profile Photo" class="profile-photo">
+
+        <div class="about-text">
+          <h2>About</h2>
+          <p>
+            I’m <strong>ZAIMIA Adam</strong>, a professional translator and interpreter  
+            (Arabic / French / English). I hold a Bachelor's and a Master's degree in  
+            Translation & Interpretation, along with two international certifications from  
+            <strong>Torjoman Alarab Universal Group</strong> (expert & certified coach).  
+            I have one year of freelance experience and collaborations with sworn translators  
+            in Guelma and Béjaïa.
+          </p>
+
+          <h3>Services</h3>
+          <ul>
+            <li>Document translation (contracts, certificates, websites)</li>
+            <li>Consecutive & simultaneous interpreting</li>
+            <li>Certified translations (on request)</li>
+            <li>Training & coaching in translation</li>
+          </ul>
+
+          <h3>Contact</h3>
+          <p>
+            Phone: <a href="tel:+213556453157">+213 556 45 31 57</a><br>
+            Email: <a href="mailto:adam.zaaimia@gmail.com">adam.zaaimia@gmail.com</a><br>
+            Instagram: <a href="https://www.instagram.com/az_translations" target="_blank">@az_translations</a>
+
+          </p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================= ARABIC VERSION ================= -->
+    <section id="ar" class="panel about-card fade-up" dir="rtl" hidden>
+      <div class="about-content">
+        <img src="profile.jpg" alt="صورة شخصية" class="profile-photo">
+
+        <div class="about-text">
+          <h2>نبذة عني</h2>
+          <p>
+            أنا <strong>آدم زعايمية</strong>، مترجم فوري وتحـريري (عربي / فرنسي / إنجليزي).
+            أحمل شهادة الليسانس والماستر في الترجمة الفورية، إضافة إلى شهادتين دوليتين من  
+            <strong>مجموعة ترجمان العرب العالمية</strong> (خبير ومدرب معتمد).  
+            لدي سنة من الخبرة في العمل الحر وتعاون مع مترجمين محلفين في قالمة وبجاية.
+          </p>
+
+          <h3>الخدمات</h3>
+          <ul>
+            <li>الترجمة التحريرية (عقود، شهادات، مواقع)</li>
+            <li>الترجمة الفورية (تتابعية ومتزامنة)</li>
+            <li>الترجمات المعتمدة (عند الطلب)</li>
+            <li>التدريب والتأطير في الترجمة</li>
+          </ul>
+
+          <h3>التواصل</h3>
+          <div class="contact-ar">
+            <p>
+              الهاتف: <a href="tel:+213556453157">+213 556 45 31 57</a><br>
+              البريد: <a href="mailto:adam.zaaimia@gmail.com">adam.zaaimia@gmail.com</a><br>  
+              إنستغرام:  
+<a href="https://www.instagram.com/az_translations" target="_blank">az_translations</a>
+
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== Simple extra panel ====== -->
+    <section class="panel small fade-up">
+      <h3>Certifications & Collaborations</h3>
+      <p>Torjoman Alarab Universal Group — Expertise certificate & Translation coach certificate.</p>
+      <p>Collaborations with sworn translators in Guelma and Béjaïa.</p>
+    </section>
+
+  </main>
+
+
+  <!-- ================= FOOTER ================= -->
+  <footer>
+    © <span id="year"></span> ZAIMIA Adam — Translation & Interpretation
+  </footer>
+
+
+  <!-- ================= SCRIPT ================= -->
+  <script>
+    const btnEn = document.getElementById('btn-en');
+    const btnAr = document.getElementById('btn-ar');
+    const en = document.getElementById('en');
+    const ar = document.getElementById('ar');
+
+    btnEn.onclick = () => {
+      btnEn.classList.add('active');
+      btnAr.classList.remove('active');
+      en.hidden = false;
+      ar.hidden = true;
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
+
+    btnAr.onclick = () => {
+      btnAr.classList.add('active');
+      btnEn.classList.remove('active');
+      en.hidden = true;
+      ar.hidden = false;
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
